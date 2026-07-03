@@ -1,0 +1,22 @@
+name: code-review
+version: 1.0.0
+description: Context-aware code review using project knowledge graph
+author: ContextBridge
+license: MIT
+status: active
+triggers:
+  - code_review
+  - pull_request
+agent_compatibility:
+  - claude-code
+  - codex
+  - cursor
+  - hermes-agent
+  - opencode
+  - gemini-cli
+context_requirements:
+  - knowledge_graph
+  - business_rules
+tags:
+  - review
+  - quality

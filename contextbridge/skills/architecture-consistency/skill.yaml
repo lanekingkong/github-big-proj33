@@ -1,0 +1,24 @@
+name: architecture-consistency
+version: 1.0.0
+description: Enforces architecture patterns and layer dependencies
+author: ContextBridge
+license: MIT
+status: active
+triggers:
+  - code_review
+  - refactor
+  - new_module
+agent_compatibility:
+  - claude-code
+  - codex
+  - cursor
+  - hermes-agent
+  - opencode
+  - gemini-cli
+context_requirements:
+  - architecture
+  - knowledge_graph
+tags:
+  - architecture
+  - patterns
+  - dependency

@@ -1,0 +1,23 @@
+name: business-rule-check
+version: 1.0.0
+description: Validates code changes against extracted business rules
+author: ContextBridge
+license: MIT
+status: active
+triggers:
+  - code_review
+  - pull_request
+  - merge_request
+agent_compatibility:
+  - claude-code
+  - codex
+  - cursor
+  - hermes-agent
+  - opencode
+  - gemini-cli
+context_requirements:
+  - business_rules
+tags:
+  - review
+  - compliance
+  - rules

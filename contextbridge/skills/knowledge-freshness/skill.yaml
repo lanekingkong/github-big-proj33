@@ -1,0 +1,24 @@
+name: knowledge-freshness
+version: 1.0.0
+description: Monitors and prevents knowledge rot in the project
+author: ContextBridge
+license: MIT
+status: active
+triggers:
+  - scheduled
+  - post_commit
+  - weekly
+agent_compatibility:
+  - claude-code
+  - codex
+  - cursor
+  - hermes-agent
+  - opencode
+  - gemini-cli
+context_requirements:
+  - knowledge_graph
+  - documentation
+tags:
+  - maintenance
+  - freshness
+  - documentation
